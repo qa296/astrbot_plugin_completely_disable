@@ -1,0 +1,21 @@
+{
+  "mode": {
+    "description": "禁用模式选择",
+    "type": "string",
+    "hint": "blacklist: 黑名单模式（名单内的用户/群聊无法使用机器人）, whitelist: 白名单模式（只有名单内的用户/群聊可以使用机器人）",
+    "default": "blacklist",
+    "options": ["blacklist", "whitelist"]
+  },
+  "admin_bypass": {
+    "description": "管理员是否绕过禁用限制",
+    "type": "bool",
+    "hint": "设置为 true 时，管理员不受禁用限制影响",
+    "default": true
+  },
+  "disable_list": {
+    "description": "禁用名单",
+    "type": "list",
+    "hint": "根据模式不同，这个名单的作用也不同。黑名单模式时，名单内的无法使用；白名单模式时，只有名单内的可以使用",
+    "default": []
+  } 
+}
