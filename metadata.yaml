@@ -1,5 +1,5 @@
-name: completely_disable # 这是你的插件的唯一识别名。
+name: astrbot_plugin_completely_disable # 这是你的插件的唯一识别名。
 desc: 通过黑名单或白名单模式完全禁止某个群聊或用户使用机器人。 # 插件简短描述
 version: v1.0 # 插件版本号。格式：v1.1.1 或者 v1.1
-author: AstrBot Plugin Developer # 作者
+author: qa296 # 作者
 repo: https://github.com/AstrBotDevs/astrbot_plugin_completely_disable # 插件的仓库地址

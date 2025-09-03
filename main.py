@@ -4,7 +4,7 @@ from astrbot.api.star import Context, Star, register
 from astrbot.api import logger
 from astrbot.api import AstrBotConfig
 
-@register("completely_disable", "AstrBot Plugin Developer", "通过黑名单或白名单模式完全禁止某个群聊或用户使用机器人", "1.0.0")
+@register("astrbot_plugin_completely_disable", "qa296", "通过黑名单或白名单模式完全禁止某个群聊或用户使用机器人", "1.0.0")
 class CompletelyDisablePlugin(Star):
     def __init__(self, context: Context, config: AstrBotConfig):
         super().__init__(context)
